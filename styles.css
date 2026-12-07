@@ -1139,15 +1139,15 @@ body {
 }
 
 .symbol-google {
-  --symbol-color: #FBBF24;
-  --symbol-glow: rgba(251, 191, 36, 0.72);
+  --symbol-color: #38BDF8;
+  --symbol-glow: rgba(56, 189, 248, 0.72);
 }
 [data-theme="light"] .symbol-google {
-  --symbol-color: #d97706;
-  --symbol-glow: rgba(217, 119, 6, 0.38);
+  --symbol-color: #0284C7;
+  --symbol-glow: rgba(2, 132, 199, 0.38);
 }
 .symbol-google .symbol-halo {
-  background: radial-gradient(circle, #FBBF24 0%, rgba(245, 158, 11, 0.28) 45%, transparent 68%);
+  background: radial-gradient(circle, #38BDF8 0%, rgba(14, 165, 233, 0.3) 45%, transparent 68%);
 }
 
 .symbol-maps {
