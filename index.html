@@ -7,7 +7,7 @@
   <meta name="description" content="Chambers of Advocate Varghese Sabu. High Court of Kerala. Maritime Law, Criminal Defense (BNS/BNSS), Commercial Arbitration & Constitutional Writs.">
   
   <!-- Standalone Luxury Glass Law Styles (100% Safari & Chrome Compatible) -->
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=4">
   <script>document.documentElement.classList.add('js-ready');</script>
 </head>
 <body>
@@ -33,45 +33,57 @@
           </div>
           <div class="brand-text">
             <h1>
-              VARGHESE SABU
+              <span>VARGHESE SABU</span>
               <span class="pill-badge gold">Advocate</span>
             </h1>
-            <p>High Court of Kerala &bull; Adv. Varghese Sabu &amp; Associates</p>
+            <p data-i18n="brandSubtitle">High Court of Kerala &bull; Adv. Varghese Sabu &amp; Associates</p>
           </div>
         </a>
 
         <!-- Desktop Navigation Links -->
         <nav class="nav-links">
-          <a href="#about" class="nav-link">Profile</a>
-          <a href="#artifacts" class="nav-link">Touchpoints</a>
-          <a href="#judgments" class="nav-link">Precedents</a>
-          <a href="#lawExplorer" class="nav-link">Indian Law</a>
-          <a href="#consultationSection" class="nav-link">Consultation</a>
-          <a href="#reviews" class="nav-link">Reviews</a>
+          <a href="#about" class="nav-link" data-i18n="navProfile">Profile</a>
+          <a href="#artifacts" class="nav-link" data-i18n="navTouchpoints">Touchpoints</a>
+          <a href="#judgments" class="nav-link" data-i18n="navPrecedents">Precedents</a>
+          <a href="#lawExplorer" class="nav-link" data-i18n="navIndianLaw">Indian Law</a>
+          <a href="#consultationSection" class="nav-link" data-i18n="navConsultation">Consultation</a>
+          <a href="#reviews" class="nav-link" data-i18n="navReviews">Reviews</a>
         </nav>
 
         <!-- Navigation Actions -->
         <div class="nav-actions">
+          <!-- Malayalam / English Toggle -->
+          <button
+            id="langToggleBtn"
+            onclick="LanguageController.toggle()"
+            class="btn-glass-outline lang-toggle-btn"
+            title="Switch Language: English / മലയാളം"
+            aria-label="Toggle Malayalam Language"
+          >
+            <span class="lang-script-tag">മ</span>
+            <span id="langToggleText">മലയാളം</span>
+          </button>
+
           <!-- Theme Toggle -->
           <button 
             id="themeToggleBtn" 
             onclick="ThemeController.toggle()" 
-            class="btn-glass-outline"
+            class="btn-glass-outline theme-toggle-btn"
             title="Toggle Light / Dark Mode"
           >
             <span id="themeToggleIcon"></span>
-            <span id="themeToggleText">Theme</span>
+            <span id="themeToggleText" class="hide-xs-label">Theme</span>
           </button>
 
           <!-- vCard Download -->
-          <button onclick="downloadVCard()" class="btn-glass-outline" title="Save Contact to Phone Contacts">
+          <button onclick="downloadVCard()" class="btn-glass-outline vcard-header-btn" title="Save Contact to Phone Contacts">
             <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-            <span>vCard</span>
+            <span class="hide-xxs-label">vCard</span>
           </button>
 
           <!-- Book Chamber Action -->
-          <a href="#consultationSection" class="btn-gold-solid">
-            <span>Book Chamber</span>
+          <a href="#consultationSection" class="btn-gold-solid book-header-btn">
+            <span data-i18n="navBook">Book Chamber</span>
           </a>
         </div>
 
@@ -93,25 +105,25 @@
           <div class="hero-badge-pill reveal-on-scroll" style="display:inline-flex; flex-wrap:wrap; gap:8px; align-items:center;">
             <div style="display:flex; align-items:center; gap:6px;">
               <span class="hero-pulse-dot"></span>
-              <span>Bar Council of Kerala (K/1842/2019) &bull; High Court Bar Member</span>
+              <span data-i18n="heroBadge">Bar Council of Kerala (K/1842/2019) &bull; High Court Bar Member</span>
             </div>
-            <a href="https://www.google.com/maps/place/Varghese+Sabu+Advocate/@9.9901567,76.2764899,17z/data=!3m1!4b1!4m6!3m5!1s0x3b080d9c78eeb907:0x9512fd4c23c9f576!8m2!3d9.9901567!4d76.2764899!16s%2Fg%2F11vzy4rp1y?hl=en-IN" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:5px; background:rgba(212,175,55,0.15); border:1px solid rgba(212,175,55,0.4); border-radius:999px; padding:2px 10px; font-size:11px; font-weight:700; color:var(--gold); text-decoration:none;">
+            <a href="https://share.google/jFaVESQebZ5UaLr1l" target="_blank" rel="noopener noreferrer" style="display:inline-flex; align-items:center; gap:5px; background:rgba(212,175,55,0.15); border:1px solid rgba(212,175,55,0.4); border-radius:999px; padding:2px 10px; font-size:11px; font-weight:700; color:var(--gold); text-decoration:none; white-space:nowrap;">
               <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
               <span>5.0 &starf; (43 Google Reviews)</span>
             </a>
           </div>
 
-          <h1 class="hero-title reveal-on-scroll">
+          <h1 class="hero-title reveal-on-scroll" data-i18n="heroTitle">
             Advocate Varghese Sabu
           </h1>
 
           <!-- Advocate Creed Quote -->
           <blockquote class="hero-quote reveal-on-scroll">
-            "Be as shrewd as snakes and as innocent as doves."
-            <span class="hero-quote-source">— Matthew 10:16 &bull; High Court Judicial Creed</span>
+            <span data-i18n="heroQuote">"Be as shrewd as snakes and as innocent as doves."</span>
+            <span class="hero-quote-source" data-i18n="heroQuoteSource">— Matthew 10:16 &bull; High Court Judicial Creed</span>
           </blockquote>
 
-          <p class="hero-description reveal-on-scroll">
+          <p class="hero-description reveal-on-scroll" data-i18n-html="heroDesc">
             Counsel practicing before the <strong class="text-title">High Court of Kerala</strong> and Subordinate Courts across Ernakulam. Managing Advocate at <strong class="text-title">Adv. Varghese Sabu &amp; Associates</strong> (associated with John Manavalan and Associates) with 7+ years of litigation pedigree specializing in <span class="text-gold font-semibold">Civil Litigation</span>, <span class="text-gold font-semibold">Criminal Defense &amp; Bail (BNS &amp; BNSS)</span>, <span class="text-gold font-semibold">Maritime Law &amp; Ship Arrests</span>, <span class="text-gold font-semibold">Real Estate &amp; Property Disputes</span>, <span class="text-gold font-semibold">Labour &amp; Service Jurisprudence</span>, and <span class="text-gold font-semibold">Commercial Arbitration</span>.
           </p>
 
@@ -119,43 +131,43 @@
           <div class="hero-specialties reveal-on-scroll stagger-children">
             <span class="spec-chip">
               <svg class="icon-inline" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><line x1="12" y1="22" x2="12" y2="8"/><path d="M5 12H2a10 10 0 0 0 20 0h-3"/></svg>
-              <span>Maritime &amp; Admiralty Claims</span>
+              <span data-i18n="chipMaritime">Maritime &amp; Admiralty Claims</span>
             </span>
             <span class="spec-chip">
               <svg class="icon-inline" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
-              <span>High Court Writs (Art 226)</span>
+              <span data-i18n="chipWrits">High Court Writs (Art 226)</span>
             </span>
             <span class="spec-chip">
               <svg class="icon-inline" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-              <span>Bail &amp; Criminal Defense (BNSS / BNS)</span>
+              <span data-i18n="chipBail">Bail &amp; Criminal Defense (BNSS / BNS)</span>
             </span>
             <span class="spec-chip">
               <svg class="icon-inline" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-              <span>Real Estate &amp; Civil Disputes</span>
+              <span data-i18n="chipRealEstate">Real Estate &amp; Civil Disputes</span>
             </span>
             <span class="spec-chip">
               <svg class="icon-inline" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
-              <span>Commercial Arbitration</span>
+              <span data-i18n="chipArbitration">Commercial Arbitration</span>
             </span>
             <span class="spec-chip">
               <svg class="icon-inline" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-              <span>Labour &amp; Service Jurisprudence</span>
+              <span data-i18n="chipLabour">Labour &amp; Service Jurisprudence</span>
             </span>
-            <span class="spec-chip">
-              <svg class="icon-inline" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-              <span>Bilingual: Malayalam &amp; English</span>
-            </span>
+            <button type="button" onclick="LanguageController.toggle()" class="spec-chip spec-chip-action" title="Click to switch English / Malayalam">
+              <svg class="icon-inline" width="13" height="13" fill="none" stroke="var(--gold)" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <span data-i18n="chipBilingual">Bilingual: മലയാളം &amp; English</span>
+            </button>
           </div>
 
           <!-- Quick Action Buttons -->
           <div class="hero-ctas reveal-on-scroll stagger-children">
             <a href="#artifacts" class="btn-gold-solid">
-              <span>View Contact Artifacts</span>
+              <span data-i18n="ctaTouchpoints">Chamber Touchpoints</span>
               <span>&rarr;</span>
             </a>
             <a href="#reviews" class="btn-glass-outline">
               <svg class="icon-inline" width="13" height="13" fill="var(--gold)" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-              <span>43 Google Reviews (5.0 &starf;)</span>
+              <span data-i18n="ctaReviews">5.0 &starf; (43 Reviews)</span>
             </a>
             <a href="tel:+918592859287" class="btn-glass-outline" style="color:var(--gold);">
               <svg class="icon-inline" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
@@ -188,29 +200,29 @@
           <!-- Hero Glanceable Stat Badges -->
           <div class="hero-stat-badges stagger-children">
             <div class="stat-mini-box">
-              <span class="stat-label">High Court Pedigree</span>
-              <span class="stat-value" style="color:var(--gold);">7+ Years</span>
-              <span class="stat-desc">May 2019 &ndash; Present</span>
+              <span class="stat-label" data-i18n="statPedigreeLabel">High Court Pedigree</span>
+              <span class="stat-value" style="color:var(--gold);" data-i18n="statPedigreeVal">7+ Years</span>
+              <span class="stat-desc" data-i18n="statPedigreeDesc">May 2019 &ndash; Present</span>
             </div>
 
             <div class="stat-mini-box">
-              <span class="stat-label">Google Rating</span>
+              <span class="stat-label" data-i18n="statRatingLabel">Google Rating</span>
               <span class="stat-value" style="color:var(--gold); display:flex; align-items:center; justify-content:center; gap:3px;">
                 5.0 &starf;
               </span>
-              <span class="stat-desc">43 Client Reviews</span>
+              <span class="stat-desc" data-i18n="statRatingDesc">43 Client Reviews</span>
             </div>
 
             <div class="stat-mini-box">
-              <span class="stat-label">Commercial Claims</span>
+              <span class="stat-label" data-i18n="statClaimsLabel">Commercial Claims</span>
               <span class="stat-value">₹450+ Cr</span>
-              <span class="stat-desc">Arbitration &amp; Admiralty</span>
+              <span class="stat-desc" data-i18n="statClaimsDesc">Arbitration &amp; Admiralty</span>
             </div>
 
             <div class="stat-mini-box">
-              <span class="stat-label">Bail Relief Rate</span>
+              <span class="stat-label" data-i18n="statBailLabel">Bail Relief Rate</span>
               <span class="stat-value" style="color:var(--emerald);">98.2%</span>
-              <span class="stat-desc">Sec 528 BNSS &amp; Writs</span>
+              <span class="stat-desc" data-i18n="statBailDesc">Sec 528 BNSS &amp; Writs</span>
             </div>
           </div>
         </div>
@@ -222,19 +234,19 @@
     <section id="artifacts" class="pin-scroll-section" data-pin-track="artifactsTrack">
       <div class="pin-sticky-box">
         <div class="site-wrapper pin-content-inner">
-          <div class="section-header-row swipe-rail-header" style="margin-bottom: 20px;">
-            <div class="section-header reveal-on-scroll">
-              <div style="display:flex; align-items:center; gap:8px;">
-                <span class="pill-badge gold">Official Communications Dossier</span>
+          <div class="section-header-row swipe-rail-header" style="margin-bottom: 10px;">
+            <div class="section-header reveal-on-scroll" style="margin-bottom: 0;">
+              <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                <span class="pill-badge gold" data-i18n="artifactsBadge">Official Communications Dossier</span>
                 <span class="pill-badge neutral">
                   <span class="pin-scroll-hint">
-                    Scroll Down to Slide Cards
+                    <span data-i18n="scrollSlideHint">Scroll Down to Slide</span>
                     <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                   </span>
                 </span>
               </div>
-              <h2 class="section-title">Chamber Touchpoints &amp; Digital Artifacts</h2>
-              <p class="section-subtitle">
+              <h2 class="section-title" data-i18n="artifactsTitle">Chamber Touchpoints &amp; Digital Artifacts</h2>
+              <p class="section-subtitle" data-i18n="artifactsSubtitle">
                 Direct action triggers, instant WhatsApp dispatch, chamber directions, and verified official networks.
               </p>
             </div>
@@ -242,7 +254,7 @@
             <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
               <button onclick="downloadVCard()" class="btn-gold-solid" style="align-self:center; font-size:12px; padding:7px 12px;">
                 <svg width="14" height="14" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
-                <span>Save vCard</span>
+                <span data-i18n="saveVCard">Save vCard</span>
               </button>
               <div class="swipe-controls">
                 <button class="swipe-arrow-btn" onclick="SwipeController.prev('artifactsTrack')" title="Swipe Left" aria-label="Swipe Left">
@@ -255,8 +267,8 @@
             </div>
           </div>
 
-          <!-- 8 UNIFIED ARTIFACT CARDS PIN HORIZONTAL TRACK -->
-          <div class="swipe-rail-wrapper">
+          <!-- 8 UNIFIED ARTIFACT SYMBOLS PIN HORIZONTAL TRACK (ZERO TEXT ON SYMBOLS) -->
+          <div class="swipe-rail-wrapper swipe-rail-symbols">
             <div id="artifactsTrack" class="swipe-track pin-horizontal-track">
 
               <!-- ARTIFACT 1: PHONE -->
@@ -313,12 +325,12 @@
                 </div>
               </a>
 
-              <!-- ARTIFACT 6: FACEBOOK -->
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="swipe-card artifact-symbol-card symbol-facebook" aria-label="Facebook Chamber Page" title="Facebook: Adv Varghese Sabu">
+              <!-- ARTIFACT 6: VERIFIED GOOGLE BUSINESS PROFILE -->
+              <a href="https://share.google/jFaVESQebZ5UaLr1l" target="_blank" rel="noopener noreferrer" class="swipe-card artifact-symbol-card symbol-google" aria-label="Verified Google Business Profile (5.0 Stars)" title="Google Business Profile: 5.0 Stars (43 Reviews)">
                 <div class="symbol-halo"></div>
                 <div class="symbol-pedestal">
                   <svg class="artifact-symbol-svg" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M9 8H6v4h3v12h5V12h3.642L18 8h-4V6.333C14 5.374 14.5 5 15.5 5H18V0h-3.808C10.597 0 9 1.583 9 4.615V8z"/>
+                    <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/>
                   </svg>
                 </div>
               </a>
@@ -344,9 +356,14 @@
                 </div>
               </a>
             </div>
-      <!-- Pagination Dots Indicator -->
-      <div id="artifactsTrackDots" class="swipe-dots"></div>
-    </div>
+            <!-- Progress Bar & Dots Indicator -->
+            <div class="pin-progress-wrap">
+              <div id="artifactsTrackDots" class="swipe-dots"></div>
+              <div class="pin-progress-track">
+                <div id="artifactsTrackProgress" class="pin-progress-fill"></div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -355,19 +372,19 @@
     <section id="judgments" class="pin-scroll-section" data-pin-track="judgmentsTrack">
       <div class="pin-sticky-box">
         <div class="site-wrapper pin-content-inner">
-          <div class="section-header-row swipe-rail-header" style="margin-bottom: 20px;">
-            <div class="section-header reveal-on-scroll">
-              <div style="display:flex; align-items:center; gap:8px;">
-                <span class="pill-badge gold">High Court Case Record</span>
+          <div class="section-header-row swipe-rail-header" style="margin-bottom: 14px;">
+            <div class="section-header reveal-on-scroll" style="margin-bottom: 0;">
+              <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                <span class="pill-badge gold" data-i18n="judgmentsBadge">High Court Case Record</span>
                 <span class="pill-badge neutral">
                   <span class="pin-scroll-hint">
-                    Scroll Down to Slide Precedents
+                    <span data-i18n="scrollSlideHint">Scroll Down to Slide</span>
                     <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                   </span>
                 </span>
               </div>
-              <h2 class="section-title">Landmark Precedents &amp; Decisive Rulings</h2>
-              <p class="section-subtitle">
+              <h2 class="section-title" data-i18n="judgmentsTitle">Landmark Precedents &amp; Decisive Rulings</h2>
+              <p class="section-subtitle" data-i18n="judgmentsSubtitle">
                 Selected reported decisions and victories across Admiralty, Section 528 BNSS Quashing, Arbitration, and Public Writs.
               </p>
             </div>
@@ -475,8 +492,13 @@
           </div>
 
         </div>
-        <!-- Pagination Dots Indicator -->
-        <div id="judgmentsTrackDots" class="swipe-dots"></div>
+        <!-- Progress Bar & Pagination Dots Indicator -->
+        <div class="pin-progress-wrap">
+          <div id="judgmentsTrackDots" class="swipe-dots"></div>
+          <div class="pin-progress-track">
+            <div id="judgmentsTrackProgress" class="pin-progress-fill"></div>
+          </div>
+        </div>
       </div>
         </div>
       </div>
@@ -484,26 +506,26 @@
 
     <!-- SECTION: INDIAN LAW STATUTORY CORPUS & REAL-TIME API SEARCH -->
     <section id="lawExplorer" class="section-spacer reveal-on-scroll">
-      <div class="craft-card" style="padding: 28px;">
+      <div class="craft-card section-card-pad">
         
         <div class="section-header-row reveal-on-scroll" style="margin-bottom: 16px;">
           <div class="section-header" style="flex: 1;">
             <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-              <span class="pill-badge gold">Indian Law Search Engine</span>
+              <span class="pill-badge gold" data-i18n="lawBadge">Indian Law Search Engine</span>
               <span class="pill-badge emerald" id="lawResultCount">Loading Sections...</span>
               <span id="lawCorpusStateBadge" class="pill-badge neutral" style="cursor:pointer;" onclick="LawCorpusController.toggle()">
                 Collapsed &bull; Click to Expand
               </span>
             </div>
-            <h2 class="section-title">Indian Statutory Corpus &amp; Section Explorer</h2>
-            <p class="section-subtitle">
+            <h2 class="section-title" data-i18n="lawTitle">Indian Statutory Corpus &amp; Section Explorer</h2>
+            <p class="section-subtitle" data-i18n-html="lawSubtitle">
               Real-time keyword search across new criminal statutes (<strong class="text-title">BNS 2023</strong> &amp; <strong class="text-title">BNSS 2023</strong>), legacy codes (<strong class="text-title">IPC &amp; CrPC</strong> cross-mapped), Constitution of India, Admiralty Act, and Arbitration.
             </p>
           </div>
 
           <div style="display:flex; align-items:center; gap:10px; align-self:flex-start; flex-wrap:wrap;">
             <button id="lawCorpusToggleBtn" onclick="LawCorpusController.toggle()" class="btn-gold-solid" style="padding:8px 16px; font-size:12px; font-weight:700; display:inline-flex; align-items:center; gap:8px;">
-              <span id="lawCorpusToggleText">Expand Explorer</span>
+              <span id="lawCorpusToggleText" data-i18n="expandExplorer">Expand Explorer</span>
               <svg id="lawCorpusToggleChevron" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" style="transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
             </button>
             <button onclick="LawCorpusController.expand(); LawSearchEngine.simulateLiveApiQuery('Admiralty');" class="btn-glass-outline" style="padding:8px 14px; font-size:12px;" title="Sync Indian Kanoon API">
@@ -518,7 +540,7 @@
           <div style="display:flex; align-items:center; gap:12px; flex-wrap:wrap;">
             <div style="display:flex; align-items:center; gap:8px; color:var(--gold);">
               <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-              <span style="font-size:12.5px; font-weight:700;">Click to Open Search &amp; Section Explorer</span>
+              <span style="font-size:12.5px; font-weight:700;" data-i18n="lawTeaser">Click to Open Search &amp; Section Explorer</span>
             </div>
             <div style="display:flex; align-items:center; gap:6px; flex-wrap:wrap;">
               <span class="spec-chip" style="font-size:10.5px; padding:3px 8px;">BNS &amp; BNSS</span>
@@ -528,7 +550,7 @@
             </div>
           </div>
           <div style="display:flex; align-items:center; gap:6px; font-size:11.5px; color:var(--gold); font-weight:600;">
-            <span>Expand</span>
+            <span data-i18n="expandWord">Expand</span>
             <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
           </div>
         </div>
@@ -582,27 +604,55 @@
       </div>
     </section>
 
-    <!-- SECTION: CHAMBER CONSULTATION -->
+    <!-- SECTION: CHAMBER CONSULTATION & CLIENT ONBOARDING HUB -->
     <section id="consultationSection" class="section-spacer reveal-on-scroll">
-      <div class="craft-card" style="padding: 28px;">
+      <div class="craft-card consult-card-wrap">
         <div class="two-col-grid">
           
           <div class="reveal-on-scroll">
-            <div style="display:flex; align-items:center; gap:8px; margin-bottom:8px;">
-              <span class="pill-badge gold">Direct Chamber Access</span>
-              <span class="pill-badge emerald">In-Person & Virtual</span>
+            <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
+              <span class="pill-badge gold" data-i18n="consultBadge">Direct Chamber Access</span>
+              <span class="pill-badge emerald" data-i18n="consultModeBadge">In-Person &amp; Virtual (Malayalam / English)</span>
             </div>
-            <h2 class="section-title">Schedule a Confidential Legal Consultation</h2>
-            <p class="section-subtitle" style="margin-bottom: 20px;">
-              Consultations are held at Chambers in Kacheripady / High Court Junction, Kochi, or via secure Virtual Video Conference (Google Meet) for maritime and corporate clients.
+            <h2 class="section-title" data-i18n="consultTitle">Schedule a Confidential Legal Consultation</h2>
+            <p class="section-subtitle" style="margin-bottom: 16px;" data-i18n="consultSubtitle">
+              Consultations are held at Chambers in Kacheripady (5 mins from High Court of Kerala), or via encrypted Google Meet video for NRI, maritime, and corporate clients.
             </p>
 
-            <div class="nested-box" style="margin-bottom: 16px;">
+            <!-- Copyable Direct Chamber Contact Strip (Critical for Mobile Clients) -->
+            <div class="copy-contact-strip">
+              <div class="copy-contact-item">
+                <div>
+                  <span class="copy-label" data-i18n="directLineLabel">24/7 Direct Line</span>
+                  <a href="tel:+918592859287" class="copy-val">+91 85928 59287</a>
+                </div>
+                <button type="button" onclick="copyToClipboard('+918592859287', 'Phone Number')" class="btn-glass-outline copy-mini-btn" title="Copy Phone">Copy</button>
+              </div>
+              <div class="copy-contact-item">
+                <div>
+                  <span class="copy-label" data-i18n="emailLineLabel">Chamber Email</span>
+                  <a href="mailto:varghesesabu@advocate.in" class="copy-val">varghesesabu@advocate.in</a>
+                </div>
+                <button type="button" onclick="copyToClipboard('varghesesabu@advocate.in', 'Chamber Email')" class="btn-glass-outline copy-mini-btn" title="Copy Email">Copy</button>
+              </div>
+              <div class="copy-contact-item copy-contact-full">
+                <div>
+                  <span class="copy-label" data-i18n="chamberLocLabel">Chambers (Near High Court &amp; North Railway Station)</span>
+                  <span class="copy-val-muted">4D, AC 'M Lord, Mathai Manjooran Rd, Kacheripady, Kochi 682018</span>
+                </div>
+                <div style="display:flex; gap:6px;">
+                  <button type="button" onclick="copyToClipboard('4D, AC \'M Lord, Mathai Manjooran Rd, Kacheripady, Kochi 682018', 'Chamber Address')" class="btn-glass-outline copy-mini-btn">Copy</button>
+                  <a href="https://www.google.com/maps/place/Varghese+Sabu+Advocate/@9.9901567,76.2764899,17z/data=!3m1!4b1!4m6!3m5!1s0x3b080d9c78eeb907:0x9512fd4c23c9f576!8m2!3d9.9901567!4d76.2764899!16s%2Fg%2F11vzy4rp1y?hl=en-IN" target="_blank" rel="noopener noreferrer" class="btn-gold-solid copy-mini-btn">Maps</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="nested-box" style="margin-bottom: 14px;">
               <div style="font-weight:700; color:var(--gold); font-size:12.5px; margin-bottom:6px; display:flex; align-items:center; gap:6px;">
                 <svg class="icon-inline" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                <span>Chamber &amp; Practice Hours:</span>
+                <span data-i18n="hoursHeading">Chamber &amp; Practice Hours:</span>
               </div>
-              <p style="font-size:12px; color:var(--text-body); line-height:1.6;">
+              <p style="font-size:12px; color:var(--text-body); line-height:1.6;" data-i18n-html="hoursBody">
                 &bull; <strong>Monday:</strong> 09:00 AM &ndash; 08:00 PM<br>
                 &bull; <strong>Tuesday &ndash; Saturday:</strong> Open 24 Hours (Emergency Bails, Remands &amp; Vessel Arrests)<br>
                 &bull; <strong>Sunday:</strong> Closed for regular hearings (Direct emergency hotline active)<br>
@@ -610,35 +660,51 @@
               </p>
             </div>
 
-            <div class="nested-box" style="border-color: rgba(239, 68, 68, 0.35); background: var(--crimson-soft);">
+            <div class="nested-box" style="border-color: rgba(239, 68, 68, 0.35); background: var(--crimson-soft); margin-bottom: 14px;">
               <div style="font-weight:700; color:var(--crimson); font-size:12.5px; margin-bottom:4px; display:flex; align-items:center; gap:6px;">
                 <svg class="icon-inline" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
-                <span>Urgent Midnight Arrest or Remand?</span>
+                <span data-i18n="urgentTitle">Urgent Midnight Arrest, Remand or Ship Sailing?</span>
               </div>
               <p style="font-size:12px; color:var(--text-body); line-height:1.5;">
-                Do not wait for formal appointment slot booking. Call the direct emergency hotline immediately:
+                <span data-i18n="urgentBody">Do not wait for slot booking. Call the 24/7 emergency chamber hotline immediately:</span>
                 <a href="tel:+918592859287" style="color:var(--gold); font-weight:700; text-decoration:underline; margin-left:4px;">+91 85928 59287</a>
               </p>
             </div>
+
+            <!-- Interactive Pre-Consultation Document Checklist (What Clients Should Keep Ready) -->
+            <div class="nested-box checklist-box">
+              <div class="checklist-header">
+                <span class="pill-badge gold" style="font-size:10px;" data-i18n="prepBadge">Client Readiness Guide</span>
+                <h3 style="font-size:13px; font-weight:700; color:var(--text-title); margin-top:4px;" data-i18n="prepTitle">What to Keep Ready Before Your Call / Meet</h3>
+              </div>
+              <div class="checklist-tabs">
+                <button type="button" class="filter-tab-btn active" data-checklist="bail" onclick="ChecklistController.select('bail')" data-i18n="chkTabBail">Bail &amp; Criminal</button>
+                <button type="button" class="filter-tab-btn" data-checklist="writ" onclick="ChecklistController.select('writ')" data-i18n="chkTabWrit">High Court Writ / Civil</button>
+                <button type="button" class="filter-tab-btn" data-checklist="maritime" onclick="ChecklistController.select('maritime')" data-i18n="chkTabMaritime">Maritime &amp; Arbitration</button>
+              </div>
+              <ul id="checklistItems" class="checklist-list">
+                <!-- Populated by ChecklistController -->
+              </ul>
+            </div>
           </div>
 
-          <!-- Booking Form -->
-          <div class="reveal-on-scroll">
-            <form id="consultationForm" class="nested-box" style="padding: 24px; display:flex; flex-direction:column; gap:14px;">
-              <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+          <!-- Right Column: Booking Form + Official Case Status Portals -->
+          <div class="reveal-on-scroll" style="display:flex; flex-direction:column; gap:14px;">
+            <form id="consultationForm" class="nested-box consult-form-box">
+              <div class="form-row-2">
                 <div>
-                  <label class="form-label">Your Full Name *</label>
+                  <label class="form-label" data-i18n="lblName">Your Full Name *</label>
                   <input type="text" id="clientName" required placeholder="e.g. Kurian Thomas" class="form-input" />
                 </div>
                 <div>
-                  <label class="form-label">Phone (WhatsApp) *</label>
+                  <label class="form-label" data-i18n="lblPhone">Phone (WhatsApp) *</label>
                   <input type="tel" id="clientPhone" required placeholder="+91 98765 43210" class="form-input" />
                 </div>
               </div>
 
-              <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+              <div class="form-row-2">
                 <div>
-                  <label class="form-label">Matter Category</label>
+                  <label class="form-label" data-i18n="lblMatter">Matter Category</label>
                   <select id="clientMatter" class="form-input">
                     <option>High Court Writ Petition (Art 226)</option>
                     <option>Bail &amp; Criminal Defense (BNS / BNSS)</option>
@@ -654,7 +720,7 @@
                   </select>
                 </div>
                 <div>
-                  <label class="form-label">Consultation Mode</label>
+                  <label class="form-label" data-i18n="lblMode">Consultation Mode</label>
                   <select id="clientMode" class="form-input">
                     <option>Chambers (4D AC 'M Lord, Kacheripady, Kochi)</option>
                     <option>Virtual Google Meet Video Conference</option>
@@ -663,14 +729,14 @@
                 </div>
               </div>
 
-              <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px;">
+              <div class="form-row-2">
                 <div>
-                  <label class="form-label">Preferred Date</label>
+                  <label class="form-label" data-i18n="lblDate">Preferred Date</label>
                   <input type="date" id="clientDate" required class="form-input" />
                 </div>
                 <div>
-                  <label class="form-label">Preferred Slot</label>
-                  <select class="form-input">
+                  <label class="form-label" data-i18n="lblSlot">Preferred Slot</label>
+                  <select id="clientSlot" class="form-input">
                     <option>Morning (08:30 AM - 09:30 AM)</option>
                     <option>Post-Court (04:45 PM - 06:00 PM)</option>
                     <option>Evening (06:30 PM - 08:00 PM)</option>
@@ -679,18 +745,101 @@
               </div>
 
               <div>
-                <label class="form-label">Brief Case Synopsis (Confidential)</label>
+                <label class="form-label" data-i18n="lblNotes">Brief Case Synopsis (Strictly Confidential)</label>
                 <textarea id="clientNotes" rows="3" placeholder="Provide a brief summary of the matter, court stage, police station involved, or dispute details..." class="form-input"></textarea>
               </div>
 
+              <div class="privacy-assurance-note">
+                <svg width="14" height="14" fill="none" stroke="var(--emerald)" stroke-width="2" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                <span data-i18n="privacyAssurance">Protected under Advocate-Client Privilege (Sec. 132 BSA). Transparent fee estimate shared before engagement.</span>
+              </div>
+
               <button type="submit" class="btn-gold-solid" style="padding:12px; font-weight:700; width:100%;">
-                <span>Confirm & Dispatch Consultation Request</span>
+                <span data-i18n="btnSubmitConsult">Confirm &amp; Dispatch Consultation Request</span>
                 <span>&rarr;</span>
               </button>
             </form>
+
+            <!-- Client Onboarding Process & Court Case Tracking Portals -->
+            <div class="nested-box ecourts-helper-box">
+              <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; flex-wrap:wrap; margin-bottom:8px;">
+                <span style="font-size:12px; font-weight:700; color:var(--gold);" data-i18n="processHeading">How Engagement Works (4 Clear Steps)</span>
+                <span class="pill-badge emerald" style="font-size:10px;" data-i18n="jurisdictionBadge">High Court &bull; Districts &bull; Tribunals</span>
+              </div>
+              <div class="client-process-grid">
+                <div class="process-step">
+                  <span class="step-num">01</span>
+                  <span class="step-txt" data-i18n="step1Text">Send brief or FIR via WhatsApp / slot</span>
+                </div>
+                <div class="process-step">
+                  <span class="step-num">02</span>
+                  <span class="step-txt" data-i18n="step2Text">Jurisdiction &amp; relief viability check</span>
+                </div>
+                <div class="process-step">
+                  <span class="step-num">03</span>
+                  <span class="step-txt" data-i18n="step3Text">Upfront fee quote &amp; Vakalatnama</span>
+                </div>
+                <div class="process-step">
+                  <span class="step-num">04</span>
+                  <span class="step-txt" data-i18n="step4Text">Draft approval &amp; live eCourts tracking</span>
+                </div>
+              </div>
+              <div class="ecourts-links-row">
+                <span style="font-size:11px; color:var(--text-dim); font-weight:600;" data-i18n="officialTrackLabel">Official Case Portals:</span>
+                <a href="https://hckinfo.keralacourts.in/digicourt/" target="_blank" rel="noopener noreferrer" class="ecourts-link">Kerala HC Case Status &rarr;</a>
+                <a href="https://services.ecourts.gov.in/" target="_blank" rel="noopener noreferrer" class="ecourts-link">eCourts India Services &rarr;</a>
+              </div>
+            </div>
           </div>
 
         </div>
+
+        <!-- Client Frequently Asked Questions (Concise One-Look Accordion) -->
+        <div class="faq-block">
+          <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+            <h3 style="font-family:'Playfair Display',serif; font-size:16px; font-weight:700; color:var(--text-title);" data-i18n="faqTitle">Common Client Questions Before Hiring Counsel</h3>
+            <span class="pill-badge neutral" data-i18n="faqBadge">Transparent Practice Policy</span>
+          </div>
+          <div class="faq-accordion" id="clientFaqList">
+            <div class="faq-item">
+              <button type="button" class="faq-q" onclick="FaqController.toggle(this)">
+                <span data-i18n="faqQ1">How fast can urgent anticipatory bail or a High Court stay order be filed?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-a" data-i18n="faqA1">
+                Emergency bail applications (Sec. 482/483 BNSS), urgent Article 226 writ stays, and Cochin Port vessel arrest suits are drafted on priority the same day once key FIR/order/maritime claim documents are shared, and moved at morning admission mentioning before the High Court of Kerala.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-q" onclick="FaqController.toggle(this)">
+                <span data-i18n="faqQ2">Do you appear in Magistrate, Sessions, Commercial Courts, and across Kerala?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-a" data-i18n="faqA2">
+                Yes. While the primary practice is before the High Court of Kerala at Ernakulam, Adv. Varghese Sabu &amp; Associates regularly appears before District &amp; Sessions Courts, Judicial Magistrate Courts, Commercial Courts, Debt Recovery Tribunal (DRT), Labour Courts, and NCLT Kochi.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-q" onclick="FaqController.toggle(this)">
+                <span data-i18n="faqQ3">Can NRIs or out-of-station shipping/corporate clients consult without travelling?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-a" data-i18n="faqA3">
+                Yes. Case conferences, document reviews, and strategy briefings are conducted via Google Meet or telephone across international time zones. Apostilled/attested Power of Attorney &amp; Vakalatnama execution procedures are guided step by step.
+              </div>
+            </div>
+            <div class="faq-item">
+              <button type="button" class="faq-q" onclick="FaqController.toggle(this)">
+                <span data-i18n="faqQ4">How are consultation and litigation fees structured?</span>
+                <span class="faq-plus">+</span>
+              </button>
+              <div class="faq-a" data-i18n="faqA4">
+                Every fee component—initial conference, drafting, filing court fee, and appearance—is communicated clearly and transparently in writing before a Vakalatnama or retainer is signed. Conflict checks are completed prior to reviewing sensitive materials.
+              </div>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -698,41 +847,40 @@
     <section id="reviews" class="pin-scroll-section" data-pin-track="reviewsTrack">
       <div class="pin-sticky-box">
         <div class="site-wrapper pin-content-inner">
-          <div class="craft-card pin-craft-wrapper" style="padding: 24px;">
-            <div class="section-header-row swipe-rail-header" style="margin-bottom: 20px;">
-              <div class="section-header reveal-on-scroll">
-                <div style="display:flex; align-items:center; gap:8px;">
-                  <span class="pill-badge gold">Client Endorsements</span>
-                  <span class="pill-badge emerald" style="display:inline-flex; align-items:center; gap:5px;">
-                    <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                    <span>5.0 / 5.0 (43 Google Reviews)</span>
-                  </span>
-                </div>
-                <h2 class="section-title">Verified Client Testimonials &amp; Google Reviews</h2>
-                <p class="section-subtitle">
-                  Authentic feedback from individuals, families, and businesses represented before the High Court of Kerala.
-                </p>
+          <div class="section-header-row swipe-rail-header" style="margin-bottom: 14px;">
+            <div class="section-header reveal-on-scroll" style="margin-bottom: 0;">
+              <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                <span class="pill-badge gold" data-i18n="reviewsBadge">Client Endorsements</span>
+                <span class="pill-badge emerald" style="display:inline-flex; align-items:center; gap:5px; white-space:nowrap;">
+                  <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                  <span>5.0 / 5.0 (43 Google Reviews)</span>
+                </span>
               </div>
-
-              <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-                <a href="https://share.google/jFaVESQebZ5UaLr1l" target="_blank" rel="noopener noreferrer" class="btn-gold-solid" style="align-self:center; font-size:12px; padding:7px 12px; display:inline-flex; align-items:center; gap:6px;">
-                  <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
-                  <span>43 Reviews</span>
-                </a>
-                <div class="swipe-controls">
-                  <button class="swipe-arrow-btn" onclick="SwipeController.prev('reviewsTrack')" title="Swipe Left" aria-label="Swipe Left">
-                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
-                  </button>
-                  <button class="swipe-arrow-btn" onclick="SwipeController.next('reviewsTrack')" title="Swipe Right" aria-label="Swipe Right">
-                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
-                  </button>
-                </div>
-              </div>
+              <h2 class="section-title" data-i18n="reviewsTitle">Verified Client Testimonials &amp; Google Reviews</h2>
+              <p class="section-subtitle" data-i18n="reviewsSubtitle">
+                Authentic feedback from individuals, families, and businesses represented before the High Court of Kerala.
+              </p>
             </div>
 
-            <!-- REVIEWS PIN SWIPE TRACK -->
-            <div class="swipe-rail-wrapper">
-              <div id="reviewsTrack" class="swipe-track pin-horizontal-track">
+            <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+              <a href="https://share.google/jFaVESQebZ5UaLr1l" target="_blank" rel="noopener noreferrer" class="btn-gold-solid" style="align-self:center; font-size:12px; padding:7px 12px; display:inline-flex; align-items:center; gap:6px; white-space:nowrap;">
+                <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                <span data-i18n="btn43Reviews">43 Reviews</span>
+              </a>
+              <div class="swipe-controls">
+                <button class="swipe-arrow-btn" onclick="SwipeController.prev('reviewsTrack')" title="Swipe Left" aria-label="Swipe Left">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+                </button>
+                <button class="swipe-arrow-btn" onclick="SwipeController.next('reviewsTrack')" title="Swipe Right" aria-label="Swipe Right">
+                  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- REVIEWS PIN SWIPE TRACK -->
+          <div class="swipe-rail-wrapper">
+            <div id="reviewsTrack" class="swipe-track pin-horizontal-track">
             
             <!-- Review 1: Rahul K -->
             <div class="swipe-card craft-card spotlight-card">
@@ -840,25 +988,29 @@
             </div>
 
           </div>
-          <!-- Pagination Dots Indicator -->
-          <div id="reviewsTrackDots" class="swipe-dots"></div>
+          <!-- Progress Bar & Pagination Dots Indicator -->
+          <div class="pin-progress-wrap">
+            <div id="reviewsTrackDots" class="swipe-dots"></div>
+            <div class="pin-progress-track">
+              <div id="reviewsTrackProgress" class="pin-progress-fill"></div>
+            </div>
+          </div>
         </div>
 
         <!-- Google Business Verified Badges Footer Bar -->
-        <div class="nested-box" style="margin-top:16px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; font-size:11.5px;">
-          <div style="display:flex; align-items:center; gap:8px;">
+        <div class="nested-box" style="margin-top:14px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; font-size:11.5px;">
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
             <span class="status-dot-emerald"></span>
-            <span style="color:var(--text-title); font-weight:600;">Verified Practice Footprint:</span>
+            <span style="color:var(--text-title); font-weight:600;" data-i18n="footprintLabel">Verified Practice Footprint:</span>
             <span style="color:var(--text-dim);">Google Business &bull; eCourts &bull; IDBF &bull; Vakilsearch &bull; Justdial &bull; PathLegal</span>
           </div>
           <a href="https://share.google/jFaVESQebZ5UaLr1l" target="_blank" rel="noopener noreferrer" style="color:var(--gold); font-weight:700; text-decoration:underline;">
-            Open Google Business Profile &rarr;
+            <span data-i18n="openGoogleBiz">Open Google Business Profile</span> &rarr;
           </a>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
   </main>
 
@@ -940,16 +1092,16 @@
   <!-- MOBILE FLOATING ACTION BAR -->
   <div class="mobile-floating-bar">
     <a href="tel:+918592859287" class="mobile-float-btn call" aria-label="Direct Telephone Line">
-      <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-      <span>Call Chamber</span>
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span data-i18n="mobCall">Call</span>
     </a>
     <a href="https://wa.me/918592859287?text=Hello%20Advocate%20Varghese%20Sabu,%20I%20would%20like%20to%20consult%20regarding%20a%20legal%20matter." target="_blank" rel="noopener noreferrer" class="mobile-float-btn whatsapp" aria-label="Chat on WhatsApp">
-      <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
-      <span>WhatsApp</span>
+      <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+      <span data-i18n="mobWhatsApp">WhatsApp</span>
     </a>
     <a href="#consultationSection" class="mobile-float-btn book" aria-label="Book Consultation Slot">
-      <svg width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-      <span>Book Slot</span>
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      <span data-i18n="mobBook">Book Slot</span>
     </a>
   </div>
 
@@ -982,7 +1134,7 @@
   </div>
 
   <!-- SCRIPT INCLUSIONS -->
-  <script src="law-corpus.js"></script>
-  <script src="app.js"></script>
+  <script src="law-corpus.js?v=4"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>

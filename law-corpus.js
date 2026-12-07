@@ -404,7 +404,7 @@ const REPORTED_JUDGMENTS = [
     title: "Ocean Blue Bunkering Ltd. v. M.V. Mediterranean Pioneer",
     subject: "Arrest of Foreign Vessel for Maritime Claim under Admiralty Act 2017",
     citation: "2023 Ker HC (Adm) 489",
-    result: "Full Bunker Claim Secured (\$480,000 USD)",
+    result: "Full Bunker Claim Secured ($480,000 USD)",
     date: "November 2023",
     summary: "Filed an urgent Admiralty Suit in rem against a Liberian-flagged bulk carrier calling at Cochin Port. Successfully secured ex-parte order of vessel arrest within 6 hours of filing. Ship owners settled total claim with interest and legal costs to lift the arrest warrant.",
     tags: ["Maritime Law", "Admiralty", "Vessel Arrest", "Cochin Port"]
